@@ -1,0 +1,8 @@
+numpy
+openai
+pyaudio
+pygame
+soundfile
+python-dotenv
+torch
+TTS
